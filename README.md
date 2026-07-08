@@ -1,4 +1,4 @@
-# C. Thiriot
+# ess-cargo
 
 
 Instructional designer
@@ -16,13 +16,6 @@ Instructional designer
 - Git
 - JavaScript
 
-## Selected work
-
-- Under construction
-
-## Writing
-
-- Under construction
 
 ## Listening
 

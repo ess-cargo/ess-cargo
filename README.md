@@ -17,10 +17,6 @@ Instructional designer
 - JavaScript
 
 
-## Listening
-
-Under construction
-
 ## Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/cthiriot)
+Under construction
